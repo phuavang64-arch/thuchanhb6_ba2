@@ -1,0 +1,5 @@
+  - Lập trình Python: 1500000 VND
+  - Lập trình Shell: 1200000 VND
+  - Phân tích dữ liệu: 1800000 VND
+  - Quản trị mạng: 1400000 VND
+Số khóa học có học phí > 1.000.000 VND: 4
